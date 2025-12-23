@@ -1,0 +1,13 @@
+{% extends 'master/base.html' %}
+{% block content %}
+  <div class="container">
+    <form action="" method="post">
+      <h2>Login</h2>
+      {% include "master/messages.html" %}
+      {% csrf_token %}
+      {{ form }}
+
+      <input type="submit" value="Login" />Do not An Account <a href="{% url 'register' %}">Register</a>
+    </form>
+  </div>
+{% endblock %}
